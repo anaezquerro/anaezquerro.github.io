@@ -59,12 +59,7 @@ ninja.data = [{
             window.open("https://medium.com/@al-folio/displaying-external-posts-on-your-al-folio-blog-b60a1d241a0a?source=rss-17feae71c3c4------2", "_blank");
           
         },
-      },{id: "books-the-godfather",
-          title: 'The Godfather',
-          description: "",
-          section: "Books",handler: () => {
-              window.location.href = "/books/the_godfather/";
-            },},{id: "news-headed-to-miami-️-to-present-our-graph-linearizations-at-emnlp-2024",
+      },{id: "news-headed-to-miami-️-to-present-our-graph-linearizations-at-emnlp-2024",
           title: 'Headed to Miami🏖️ to present our graph linearizations at EMNLP 2024!',
           description: "",
           section: "News",},{id: "news-if-you-have-approached-me-in-our-poster-session-at-emnlp-2024-or-you-did-not-have-time-to-do-it-feel-free-to-ask-any-doubt-about-our-work",
@@ -96,6 +91,9 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-very-happy-to-announce-that-i-will-join-amazon-science-madrid-as-an-intern-in-september-2026",
           title: 'Very happy to announce that I will join Amazon Science (Madrid) as an...',
+          description: "",
+          section: "News",},{id: "news-our-paper-relational-abstractions-for-spatial-reasoning-with-diffusion-models-has-been-accepted-at-iclr-2027",
+          title: 'Our paper Relational Abstractions for Spatial Reasoning with Diffusion Models has been accepted...',
           description: "",
           section: "News",},{
         id: 'social-bluesky',
